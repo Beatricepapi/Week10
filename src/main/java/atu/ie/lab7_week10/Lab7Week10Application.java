@@ -1,0 +1,13 @@
+package atu.ie.lab7_week10;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class Lab7Week10Application {
+
+    public static void main(String[] args) {
+        SpringApplication.run(Lab7Week10Application.class, args);
+    }
+
+}
